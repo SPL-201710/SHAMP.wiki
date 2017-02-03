@@ -1,6 +1,6 @@
 #Nombre del grupo: SIA
 ##Nombre del proyecto: SHAMP
-![](http://imgur.com/a/tqKXE)
+![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
 ## Integrantes
 ###Nicolas Ordoñez Chala
