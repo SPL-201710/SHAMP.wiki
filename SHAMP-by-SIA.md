@@ -23,6 +23,21 @@ Ingeniero de Sistemas egresado de la universidad de los Andes en 2012. Actualmen
 * Asegurar la calidad de los activos producidos
 * Definir planes de pruebas para los activos
 * Apoyar en la coordinación del grupo para la construcción de los activos
+
+###3 - Sergio David Bravo Talero
+![](https://www.facebook.com/photo.php?fbid=10152634228443573&set=a.479425713572.290759.786053572&type=3&theater)
+###Biografía: 
+Ingeniero mecatrónico egresado de la Universidad Militar Nueva Granada. Actualmente me desempeño como desarrollador iOS senior para una compañía líder en innovación en Colombia. Conocimiento avanzado en Objective-C y Swift. Adicionalmente con experiencia en liderar equipos de trabajo.
+
+###Rol: Líder de desarrollo de productos.
+
+###Responsabilidades: 
+Liderar el proceso de definición, configuración y derivación de un producto concreto construido a partir de los activos de la línea.
+Sus metas son:
+* Velar por la máxima reutilización de artefactos de la línea.
+* Identificar problemas con la reutilización de los artefactos.
+* Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
+
 ##Familia de productos:
 
 
@@ -30,4 +45,3 @@ Ingeniero de Sistemas egresado de la universidad de los Andes en 2012. Actualmen
 
 
 ##Calendario de actividades:
-
