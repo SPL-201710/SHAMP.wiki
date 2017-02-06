@@ -25,7 +25,7 @@ Ingeniero de Sistemas egresado de la universidad de los Andes en 2012. Actualmen
 * Apoyar en la coordinación del grupo para la construcción de los activos
 
 ###3 - Sergio David Bravo Talero
-![](https://www.facebook.com/photo.php?fbid=10152634228443573&l=bf201a8649)
+![](https://www.facebook.com/photo.php?fbid=10152634228443573&set=a.479425713572.290759.786053572&type=3&l=bf201a8649&size=640%2C640&player_origin=photos)
 ###Biografía: 
 Ingeniero mecatrónico egresado de la Universidad Militar Nueva Granada. Actualmente me desempeño como desarrollador iOS senior para una compañía líder en innovación en Colombia. Conocimiento avanzado en Objective-C y Swift. Adicionalmente con experiencia en liderar equipos de trabajo.
 
