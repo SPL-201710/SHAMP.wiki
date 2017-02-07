@@ -38,6 +38,20 @@ Sus metas son:
 * Identificar problemas con la reutilización de los artefactos.
 * Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
 
+###3 - Fredy Gonzalo Captuayo Novoa
+![](https://fb-s-d-a.akamaihd.net/h-ak-xla1/v/t1.0-9/12289468_10153807570417682_7029754735761783087_n.jpg?oh=05b8f87b5c03587baf2d1402fe0518df&oe=590EA16F&__gda__=1497275991_e2f7d0e5f8346b43485b16a64da0b0e9)
+###Biografía: 
+Ingeniero mecatrónico egresado de la Universidad Militar Nueva Granada. Actualmente me desempeño como desarrollador iOS senior para una compañía líder en innovación en Colombia. Conocimiento avanzado en Objective-C y Swift. Adicionalmente con experiencia en liderar equipos de trabajo.
+
+###Rol: Líder de desarrollo de productos.
+
+###Responsabilidades: 
+Liderar el proceso de definición, configuración y derivación de un producto concreto construido a partir de los activos de la línea.
+Sus metas son:
+* Velar por la máxima reutilización de artefactos de la línea.
+* Identificar problemas con la reutilización de los artefactos.
+* Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
+
 ##Familia de productos:
 
 
