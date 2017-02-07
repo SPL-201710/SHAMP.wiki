@@ -38,19 +38,23 @@ Sus metas son:
 * Identificar problemas con la reutilización de los artefactos.
 * Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
 
-###3 - Fredy Gonzalo Captuayo Novoa
+###4 - Fredy Gonzalo Captuayo Novoa
 ![](https://fb-s-d-a.akamaihd.net/h-ak-xla1/v/t1.0-9/12289468_10153807570417682_7029754735761783087_n.jpg?oh=05b8f87b5c03587baf2d1402fe0518df&oe=590EA16F&__gda__=1497275991_e2f7d0e5f8346b43485b16a64da0b0e9)
 ###Biografía: 
-Ingeniero mecatrónico egresado de la Universidad Militar Nueva Granada. Actualmente me desempeño como desarrollador iOS senior para una compañía líder en innovación en Colombia. Conocimiento avanzado en Objective-C y Swift. Adicionalmente con experiencia en liderar equipos de trabajo.
+Ingeniero de Sistemas con 3+ años de experiencia en diseño y desarrollo de software aplicando buenas prácticas y tecnologías de vanguardia; con excelentes relaciones interpersonales y habilidad para trabajar en equipo, facilidad de aprendizaje, responsable, honesto y competente de cumplir funciones y cargos.
 
-###Rol: Líder de desarrollo de productos.
+Con conocimientos en análisis y diseño de sistemas de información, UML(Lenguaje Unificado de Modelado), patrones de diseño, lenguajes de programación (Java, PHP, Python, JS), haciendo uso de diferentes frameworks (Spring, Hibernate, Jquery, Struts, ZK, Vaadin, Django, MongoEngine), bases de datos (MySQL, PostgreSQL, MongoDB), lenguajes de marcado (HTML5, XML y XHTML) y servidores de aplicaciones (Tomcat, Jboss, Apache, Wildfly). 
+
+Con habilidades de emprendimiento, liderazgo, planificación, organización y seguimiento que generan un ambiente laboral que propicie la lealtad, la responsabilidad, crecimiento integral y competencias para cumplir los objetivos proyectados. 
+
+###Rol: Líder de proyecto.
 
 ###Responsabilidades: 
-Liderar el proceso de definición, configuración y derivación de un producto concreto construido a partir de los activos de la línea.
+Liderar.
 Sus metas son:
-* Velar por la máxima reutilización de artefactos de la línea.
-* Identificar problemas con la reutilización de los artefactos.
-* Dar retroalimentación sobre modificaciones y/o creación de nuevos activos.
+* 
+* 
+* 
 
 ##Familia de productos:
 
