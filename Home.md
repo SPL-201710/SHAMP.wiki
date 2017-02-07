@@ -61,10 +61,13 @@ Sus metas son:
 
 ##Familia de productos:
 ###SHAMP - Retail: 
+![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
 Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
 ###SHAMP - Portafolio: 
+![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
 Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
 ###SHAMP - Agenda:
+![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
