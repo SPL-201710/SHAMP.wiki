@@ -1,5 +1,5 @@
 #Nombre del grupo: SIA
-![](https://postimg.org/image/3whgkex01/)
+![](https://s24.postimg.org/vju5yii6t/SIAlogo_Andes.jpg)
 
 ##Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
@@ -62,11 +62,11 @@ Sus metas son:
 * 
 
 ##Familia de productos:
-+SHAMP - Tienda: Venta de productos de múltiples tiendas y agregarlas a un carro único.
-+SHAMP - Portafolio: Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
-+SHAMP - Agenda: Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
++ SHAMP - Tienda: Venta de productos de múltiples tiendas y agregarlas a un carro único.
++ SHAMP - Portafolio: Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
++ SHAMP - Agenda: Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
-+SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
++ SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
 
 ##Calendario de actividades:
