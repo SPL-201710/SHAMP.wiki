@@ -52,10 +52,10 @@ Con conocimientos en análisis y diseño de sistemas de información, UML(Lengua
 
 Con habilidades de emprendimiento, liderazgo, planificación, organización y seguimiento que generan un ambiente laboral que propicie la lealtad, la responsabilidad, crecimiento integral y competencias para cumplir los objetivos proyectados. 
 
-###Rol: Líder de proyecto.
+###Rol: Líder del proyecto.
 
 ###Responsabilidades: 
-Liderar.
+Conducir el grupo y se asegura de que todos los integrantes reportan sus datos de actividades en el sitio web y terminan su trabajo como se planeó.
 Sus metas son:
 * Construir y mantener un equipo efectivo. 
 * Motivar al grupo y ayudar a resolver los conflictos internos.
