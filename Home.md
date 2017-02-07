@@ -62,9 +62,12 @@ Sus metas son:
 * Liderar y realizar un seguimiento del proyecto.
 
 ##Familia de productos:
-+ SHAMP - Retail: Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
-+ SHAMP - Portafolio: Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
-+ SHAMP - Agenda: Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
++ #SHAMP - Retail: 
+Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
++ #SHAMP - Portafolio: 
+Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
++ #SHAMP - Agenda: 
+Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
 + SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
