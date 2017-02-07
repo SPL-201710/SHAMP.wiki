@@ -59,12 +59,12 @@ Sus metas son:
 * Motivar al grupo y ayudar a resolver los conflictos internos.
 * Liderar y realizar un seguimiento del proyecto.
 
-##Familia de productos:
-#SHAMP - Retail: 
+###Familia de productos:
+##SHAMP - Retail: 
 * Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
-#SHAMP - Portafolio: 
+##SHAMP - Portafolio: 
 * Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
-#SHAMP - Agenda: 
+##SHAMP - Agenda: 
 * Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
