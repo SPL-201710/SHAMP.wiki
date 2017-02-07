@@ -1,4 +1,6 @@
 #Nombre del grupo: SIA
+![](https://postimg.org/image/3whgkex01/)
+
 ##Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
@@ -11,6 +13,9 @@
 
 ###Rol: Líder de arquitectura. 
 ###Responsabilidades: 
+-Proponer una arquitectura a la medida para el proyecto.
+-Aprovechar las habilidades de cada integrante.
+-Guiar en la construcción de vistas
 
 ###2 - David Leonardo Gómez
 
@@ -57,9 +62,11 @@ Sus metas son:
 * 
 
 ##Familia de productos:
-
++SHAMP - Tienda: Venta de productos de múltiples tiendas y agregarlas a un carro único.
++SHAMP - Portafolio: Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
++SHAMP - Agenda: Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
-
++SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
 
 ##Calendario de actividades:
