@@ -62,7 +62,7 @@ Sus metas son:
 * Liderar y realizar un seguimiento del proyecto.
 
 ##Familia de productos:
-+ SHAMP - Tienda: Venta de productos de múltiples tiendas y agregarlas a un carro único.
++ SHAMP - Retail: Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
 + SHAMP - Portafolio: Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
 + SHAMP - Agenda: Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
