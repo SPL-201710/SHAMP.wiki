@@ -57,9 +57,9 @@ Con habilidades de emprendimiento, liderazgo, planificación, organización y se
 ###Responsabilidades: 
 Liderar.
 Sus metas son:
-* 
-* 
-* 
+* Construir y mantener un equipo efectivo. 
+* Motivar al grupo y ayudar a resolver los conflictos internos.
+* Liderar y realizar un seguimiento del proyecto.
 
 ##Familia de productos:
 + SHAMP - Tienda: Venta de productos de múltiples tiendas y agregarlas a un carro único.
