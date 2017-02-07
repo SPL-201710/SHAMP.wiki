@@ -70,3 +70,4 @@ Sus metas son:
 + SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
 
 ##Calendario de actividades:
+![](https://s30.postimg.org/k5yt49idd/calendario_Actividades.png)
