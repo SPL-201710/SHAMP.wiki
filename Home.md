@@ -1,4 +1,4 @@
-#Nombre del grupo: SIA
+# #Nombre del grupo: SIA
 ![](https://s24.postimg.org/vju5yii6t/SIAlogo_Andes.jpg)
 
 ##Nombre del proyecto: SHAMP
