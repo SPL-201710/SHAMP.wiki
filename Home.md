@@ -2,6 +2,17 @@
 ##Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
+##Familia de productos:
+###SHAMP - Retail: 
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
+Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
+###SHAMP - Portafolio: 
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
+Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
+###SHAMP - Agenda:
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
+Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
+
 ## Integrantes
 ###1 - Nicolas Ordoñez Chala
 ![](https://fb-s-a-a.akamaihd.net/h-ak-xfp1/v/t1.0-9/14591775_10210234223108154_1090837251604571481_n.jpg?oh=1878229d31b44044821c37fa02780694&oe=590E6085&__gda__=1493001486_f5fbcc69a70df493c4121d9e0f103df9)
@@ -58,17 +69,6 @@ Sus metas son:
 * Construir y mantener un equipo efectivo. 
 * Motivar al grupo y ayudar a resolver los conflictos internos.
 * Liderar y realizar un seguimiento del proyecto.
-
-##Familia de productos:
-###SHAMP - Retail: 
-![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
-Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
-###SHAMP - Portafolio: 
-![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
-Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
-###SHAMP - Agenda:
-![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
-Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
 + SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
