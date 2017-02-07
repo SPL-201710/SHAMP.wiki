@@ -61,13 +61,14 @@ Sus metas son:
 
 ##Familia de productos:
 ###SHAMP - Retail: 
-![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
+![](https://fb-s-d-a.akamaihd.net/h-ak-xla1/v/t1.0-9/12289468_10153807570417682_7029754735761783087_n.jpg?oh=05b8f87b5c03587baf2d1402fe0518df&oe=590EA16F&__gda__=1497275991_e2f7d0e5f8346b43485b16a64da0b0e9)
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
 Permitir la venta de productos del sector retail por medio de una plataforma donde el usario selecciona los productos que desee y los recibe en el domicilio especificado.
 ###SHAMP - Portafolio: 
-![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
 Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
 ###SHAMP - Agenda:
-![](https://www.linkedin.com/pulse/4-ways-retailers-can-make-10x-revenue-through-right-retail-prakash)
+![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ##Metodología de Desarrollo:
