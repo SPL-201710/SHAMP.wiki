@@ -10,7 +10,7 @@ Permitir la venta de productos del sector retail por medio de una plataforma don
 ![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
 Permitir la integración entre clientes finales y proveedores de productos o servicios personalizados. 
 ###SHAMP - Agenda:
-![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
+![agent](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGH9siUYyqJEw6P2UE30aK6pwqoWuBdoD5AYhi9TD0EFJl_f2XoQ)
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
 
 ## Integrantes
