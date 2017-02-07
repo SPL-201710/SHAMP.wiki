@@ -13,9 +13,9 @@
 
 ###Rol: Líder de arquitectura. 
 ###Responsabilidades: 
--Proponer una arquitectura a la medida para el proyecto.
--Aprovechar las habilidades de cada integrante.
--Guiar en la construcción de vistas
+- Proponer una arquitectura a la medida para el proyecto.
+- Aprovechar las habilidades de cada integrante.
+- Guiar en la construcción de vistas
 
 ###2 - David Leonardo Gómez
 
