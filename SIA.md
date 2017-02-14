@@ -11,5 +11,5 @@ Ser una empresa caracterizada a nivel Nacional por la eficiencia en el desarroll
 ##Metodología de Desarrollo: SCRUM
 Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
 
-
+#Equipo de trabajo:
 [Aquí](https://github.com/SPL-201710/SHAMP/wiki/Integrantes) información sobre nuestro equipo de trabajo
