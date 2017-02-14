@@ -18,4 +18,8 @@ Permitir la integración entre clientes finales y proveedores de productos o ser
 ###SHAMP - Agenda:
 ![agent](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGH9siUYyqJEw6P2UE30aK6pwqoWuBdoD5AYhi9TD0EFJl_f2XoQ)
 
-Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio. 
+Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio.
+
+
+## Diagramas
+Para más información sobre los diagramas realizados, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
