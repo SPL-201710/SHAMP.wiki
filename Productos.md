@@ -1,6 +1,9 @@
 #Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
+##Calendario de actividades:
+![](https://s30.postimg.org/k5yt49idd/calendario_Actividades.png)
+
 ##Familia de productos:
 ###SHAMP - Retail: 
 ![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
