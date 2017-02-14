@@ -8,4 +8,8 @@ Ofrecer Software de calidad de manera oportuna con herramientas sofisticadas.
 ##Visión: 
 Ser una empresa caracterizada a nivel Nacional por la eficiencia en el desarrollo de software.
 
+##Metodología de Desarrollo:
++ SCRUM: Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
+
+
 ##Integrantes:
