@@ -12,5 +12,4 @@ Ser una empresa caracterizada a nivel Nacional por la eficiencia en el desarroll
 Metodología Ágil mas usada en la actualidad con la flexibilidad de desarrollar proyectos de Software. 
 
 
-##Integrantes:
-[Ver más](https://github.com/SPL-201710/SHAMP/wiki/Integrantes)
+[Aquí](https://github.com/SPL-201710/SHAMP/wiki/Integrantes) información sobre nuestro equipo de trabajo
