@@ -1,15 +1,11 @@
-##Nombre del grupo:
-![S.I.A.](https://s11.postimg.org/4o5u7so6r/SIAlogo_Andes.jpg)
+##S.I.A.
+![](https://s11.postimg.org/4o5u7so6r/SIAlogo_Andes.jpg)
 
-##Nombre del proyecto: 
-![SHAMP](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
+##Proyecto SHAMP 
+![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
 * [¿Que es S.I.A.?](https://github.com/SPL-201710/SHAMP/wiki/SIA)
 * [Integrantes](https://github.com/SPL-201710/SHAMP/wiki/Integrantes)
 * [Productos](https://github.com/SPL-201710/SHAMP/wiki/Productos)
 * [Diagramas](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
-
-
-2017
-
 
