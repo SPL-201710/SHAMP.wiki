@@ -6,17 +6,23 @@
 ## Diagrama de Despliegue
 ![](https://s14.postimg.org/47stnh269/Diagrama_Despliegue.png)
 
-## Diagrama de casos de uso y componentes
+## Diagrama de componentes
 ![](https://s4.postimg.org/6a4qi98tp/Diagrama_de_Componentes.png)
 
-Se realizo un diagrama de caso de uso y de componente para cada uno de los siguientes módulos
+## Diagrama de Casos de Uso
 
-+ Módulo de compras
-+ Módulo de productos
-+ Módulo de usuarios
-+ Módulo de Carga de imagenes
-+ Módulo de Redes Sociales
-+ Módulo de Agenda
-+ Módulo de Filtros
-+ Módulo de Motor de promociones
-+ Módulo de Notificaciones
+Los diagramas de casos de uso se agruparon por actores para facilitar su lectura:
+
+### Cliente
+
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Cliente.png)
+
+### Artista
+
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Artista.png)
+
+### Administrador
+
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Admin.png)
+
+
