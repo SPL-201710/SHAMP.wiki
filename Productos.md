@@ -1,9 +1,6 @@
 #Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
-##Calendario de actividades:
-![](https://s30.postimg.org/k5yt49idd/calendario_Actividades.png)
-
 ##Familia de productos:
 ###SHAMP - Retail: 
 ![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
@@ -20,6 +17,9 @@ Permitir la integración entre clientes finales y proveedores de productos o ser
 
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio.
 
+## Calendario
+Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/Calendario)
+)
 
 ## Diagramas
 Para más información sobre los diagramas realizados, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
