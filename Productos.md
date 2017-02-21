@@ -22,3 +22,5 @@ Para más información sobre el calendario, ingrese [aquí](https://github.com/S
 
 ## Diagramas
 Para más información sobre los diagramas realizados, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
+
+[Volver al inicio](https://github.com/SPL-201710/SHAMP/wiki/Home)
