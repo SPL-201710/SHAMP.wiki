@@ -25,5 +25,7 @@ A nivel de aplicación se deben realizar los siguientes cambios para soportar la
 
 ## Modelo de operación
 Se presentan las etapas principales del modelo de operación para la creación de un producto personalizado dentro de la plataforma. Cada uno de los procesos requiere el desarrollo de una funcionalidad especifica adicional.
+![](https://s31.postimg.org/krb495fq3/bpmn.png)
+
 
 [Volver al inicio](http://www.github.com/SPL-201710/SHAMP/wiki/Home)
