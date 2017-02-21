@@ -7,6 +7,7 @@
 * [¿Que es S.I.A.?](https://github.com/SPL-201710/SHAMP/wiki/SIA)
 * [Integrantes](https://github.com/SPL-201710/SHAMP/wiki/Integrantes)
 * [Productos](https://github.com/SPL-201710/SHAMP/wiki/Productos)
+* [Propuesta de valor](https://github.com/SPL-201710/SHAMP/wiki/Propuesta-de-valor)
 * [Diagramas](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
 * [Calendario](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
 
