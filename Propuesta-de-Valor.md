@@ -1,19 +1,19 @@
 # SHAMP – Propuesta de Valor
 ## Nombre: Propuesta por el cliente
 ### Descripción 
-Bajo este esquema el cliente puede solicitar un diseño totalmente personalizado a alguno de los proveedores que están en la plataforma. El cliente pude verificar los diseños y sus creadores para seleccionar el que el consideré más alienado a sus gustos. Posterior a ello el cliente puede generar una negociación directa con el diseñador para establecer los parámetros del diseño y los costos que este va a tener 
+Esta propuesta busca permitir a un usuario contactar a un artista de su preferencia para solicitarle un diseño específico, este diseño es exclusivo del cliente y no puede ser puesto en venta por el artista. 
 
 ### Funcionalidades Variables
-Para lograr esta funcionalidad es necesario incluir ciertas opciones dentro de la plataforma: 
-* **Comunicación:** es necesario permitir la comunicación directa entre el cliente y el diseñador a través de mensajes directos, ya que no todos los aspectos se pueden trabajar por medio de comentarios en los productos
-* **Producto personalizado:** el proveedor debe poder generar un producto personalizado según las necesidades del cliente, el cual solo puede ser accedido por el cliente que lo solicito.
-* **Pagos Anticipados:** debido a que el artista va a realizar un trabajo personalizado para un cliente, es necesario diseñar un esquema como pagos anticipados, en donde el cliente debe cancelar una porción del valor del diseño acordado con el artista para que se inicie la elaboración del mismo. Una vez se finalice el diseño y sea entregado al cliente , se debe cancelar la porción faltante.
-* **Facturación de producto:** Como el entregable está completamente personalizado, la plataforma debe permitir la facturación del mismo teniendo en cuenta las negociaciones realizadas y el cobro de las comisiones pertinentes.
+Para lograr esta funcionalidad es necesario incluir los siguientes parámetros:
+* **Comunicación:** para lograr que el producto sea lo más fiel al concepto y las necesidades del cliente, debe existir una comunicación fluida entre este y el artista, por lo cual se manejará un chat entre los dos.
+* **Producto personalizado:** el artista debe entregar un diseño que se ajuste a las necesidades del cliente y este diseño no podrá ser comercializado por el artista.
+* **Pagos Anticipados:** una vez el artista y el cliente hayan acordado un monto a pagar por el diseño solicitado, el cliente deberá realizar un pago correspondiente al 40% del valor acordado. Este dinero no será reembolsable si cliente desiste de su solicitud de diseño.
+* **Facturación de producto:** cuando exista común aceptación por parte del artista y del cliente del producto final, el cliente tendrá que pagar el monto restante, es decir el 60% adicional valor acordado. 
 
 ### Ventajas
-Al incluir esta funcionalidad en la plataforma, se brindan servicios adicionales a los clientes y proveedores ya que no solo se permiten diseños ya generados, sino que es posible que un cliente realice todas las personalizaciones que desee a su diseño y obtenga un producto único. Para los proveedores pueden ofrecer servicios adicionales ya que no solo están atados a los diseños que ellos generan, sino que también puede ofrecer sus servicios de diseño personalizado.
-
-Lo anterior puede ser muy útil para la generación de campañas publicitarias y/o empresariales en donde se requiere logos personalizados y un gran volumen de camisetas.
+* **Brindar servicios adicionales a los clientes y proveedores, permitiendo a los clientes obtener productos únicos que se ajusten a sus necesidades. 
+* **Ofrecer servicios adicionales de diseño personalizado, permitiendo a los artistas recibir mayores ganancias.
+* **Brindar servicios a campañas publicitarias y/o empresariales o donde se requiera de logos personalizados.
  
 ### Cambios a nivel de aplicación
 A nivel de aplicación se deben realizar los siguientes cambios para soportar la funcionalidad
