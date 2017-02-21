@@ -8,7 +8,7 @@
 * [Integrantes](https://github.com/SPL-201710/SHAMP/wiki/Integrantes)
 * [Productos](https://github.com/SPL-201710/SHAMP/wiki/Productos)
 * [Propuesta de valor](https://github.com/SPL-201710/SHAMP/wiki/Propuesta-de-valor)
-* [Familia de Productos](https://github.com/SPL-201710/SHAMP/wiki/Propuesta-de-valor)
+* [Familia de Productos](https://github.com/SPL-201710/SHAMP/wiki/Familia-de-Productos)
 * [Diagramas](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
 * [Calendario](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
 
