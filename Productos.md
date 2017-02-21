@@ -18,7 +18,7 @@ Permitir la integración entre clientes finales y proveedores de productos o ser
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio.
 
 ## Calendario
-Para más información sobre el calendario, ingrese [aquí]https://github.com/SPL-201710/SHAMP/wiki/Calendario)
+Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
 
 ## Diagramas
 Para más información sobre los diagramas realizados, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
