@@ -11,15 +11,15 @@ Para lograr esta funcionalidad es necesario incluir los siguientes parámetros:
 * **Facturación de producto:** cuando exista común aceptación por parte del artista y del cliente del producto final, el cliente tendrá que pagar el monto restante, es decir el 60% adicional valor acordado. 
 
 ### Ventajas
-* **Brindar servicios adicionales a los clientes y proveedores, permitiendo a los clientes obtener productos únicos que se ajusten a sus necesidades. 
-* **Ofrecer servicios adicionales de diseño personalizado, permitiendo a los artistas recibir mayores ganancias.
-* **Brindar servicios a campañas publicitarias y/o empresariales o donde se requiera de logos personalizados.
+* Brindar servicios adicionales a los clientes y proveedores, permitiendo a los clientes obtener productos únicos que se ajusten a sus necesidades. 
+* Ofrecer servicios adicionales de diseño personalizado, permitiendo a los artistas recibir mayores ganancias.
+* Brindar servicios a campañas publicitarias y/o empresariales o donde se requiera de logos personalizados.
  
 ### Cambios a nivel de aplicación
 A nivel de aplicación se deben realizar los siguientes cambios para soportar la funcionalidad
-* **Mensaje:** se debe generar un módulo de mensajería que permita el intercambio de comunicaciones entre el cliente final y el diseñador. Estos mensajes deben permitir atar contenido gráfico para que tanto el usuario como el proveedor expongan necesidades y avances.
-* **Manejo de Anticipos:** Se debe estructuran el manejo de anticipos para las ordenes personalizadas una vez se hayan definido las condiciones de negociación y entregable por parte del diseñador. Este valor de anticipo debe ser descontado del valor final una vez se haya entregado el diseño final y el cliente formalice la compra.
-* **Productos privados:** Debido a que el diseño esta realizado exclusivamente para un cliente final el diseñador debe estar en la capacidad de generar un producto privado para que sea revisado y comprado exclusivamente por el cliente final que lo solicito. Con esto el diseñador generará un producto privado en la plataforma y enviará el link de acceso al cliente final para que pueda acceder al mismo y poder generar el proceso de compra.
+* **Mensaje:** se debe implementar un módulo de chat que permita comunicación cliente - diseñador. Estos mensajes deben permitir atar contenido gráfico para que tanto el usuario como el proveedor expongan necesidades y avances.
+* **Manejo de Anticipos:** Se debe estructurar el manejo de anticipos para las ordenes personalizadas una vez se hayan definido las condiciones de negociación y entregable por parte del diseñador. Este valor de anticipo debe ser descontado del valor final una vez se haya entregado el diseño final y el cliente formalice la compra.
+* **Productos privados:** Debido a que el diseño esta realizado exclusivamente para un cliente final el diseñador debe estar en la capacidad de generar un producto privado para que sea revisado exclusivamente por el cliente final que lo solicito. Con esto el diseñador generará un producto privado en la plataforma y enviará el link de acceso al cliente final para que pueda acceder al mismo y poder generar el proceso de compra.
 * **Facturación de comisión:** por la generación de los productos personalizados se debe poder generar una comisión de facturación al diseñador por los servicios de intermediación entre el cliente.
 * **Filtros:** sin importar si el diseño es general o personalizado, la aplicación debe permitir aplicar filtros al diseño. Estos filtros son predefinidos, por ejemplo (sepia, blur, black and White, etc) no implica que el usuario como tal puede alterar el diseño presentado. Esta opción se presenta cuando el usuario esta diseñando su camiseta, antes de agregarla al carrito de compras.
 
