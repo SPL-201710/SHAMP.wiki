@@ -17,6 +17,16 @@ Permitir la integración entre clientes finales y proveedores de productos o ser
 
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio.
 
+## Familia de Productos
+
+A continuación se presenta el cuadro comparativo de la familia de productos que se desean generar, teniendo en cuenta los componentes comunes y variables en cada caso.
+
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/Tabla%20de%20Comparacion%20de%20Productos.jpeg)
+
+Para mayor información por favor remitirse a la presentación del proyecto
+
+[Presentación Inicial](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx)
+
 ## Calendario
 Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
 
