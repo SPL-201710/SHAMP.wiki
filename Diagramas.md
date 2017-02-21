@@ -4,7 +4,7 @@
 ![](https://s7.postimg.org/5kc0fotzf/Diagrama_de_Clases.png)
 
 ## Diagrama de Despliegue
-![](https://s14.postimg.org/47stnh269/Diagrama_Despliegue.png)
+![](https://s18.postimg.org/66dpliy89/Diagrama_Despliegue.png)
 
 ## Diagrama de componentes
 ![](https://s4.postimg.org/6a4qi98tp/Diagrama_de_Componentes.png)
