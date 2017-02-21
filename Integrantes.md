@@ -54,3 +54,5 @@ Sus metas son:
 * Construir y mantener un equipo efectivo. 
 * Motivar al grupo y ayudar a resolver los conflictos internos.
 * Liderar y realizar un seguimiento del proyecto.
+
+[Volver al inicio](https://github.com/SPL-201710/SHAMP/wiki/Home)
