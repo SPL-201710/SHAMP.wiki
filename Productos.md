@@ -19,7 +19,6 @@ Administrar la agenda diaria de un artista independiente para el desarrollo de l
 
 ## Calendario
 Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/Calendario)
-)
 
 ## Diagramas
 Para más información sobre los diagramas realizados, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Diagramas)
