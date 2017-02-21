@@ -15,14 +15,14 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 
 ### Cliente
 
-![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Cliente.png)
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_ClienteV3.png)
 
 ### Artista
 
-![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Artista.png)
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_ArtistaV3.png)
 
 ### Administrador
 
-![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Admin.png)
+![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_AdminV3.png)
 
 [Volver al inicio](https://github.com/SPL-201710/SHAMP/wiki/Home)
