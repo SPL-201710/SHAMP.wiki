@@ -25,4 +25,4 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_Admin.png)
 
-
+[Volver al inicio](https://github.com/SPL-201710/SHAMP/wiki/Home)
