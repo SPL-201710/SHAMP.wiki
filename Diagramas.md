@@ -22,7 +22,7 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_AdminV3.png)
 
 ## Diagrama de variabilidad
-![](https://s28.postimg.org/zf1voq071/Shamp_Variabilidad.png)
+![](https://s11.postimg.org/6pvhhzmhf/Shamp_Variabilidad2.png)
 
 ###Posibles combinaciones
 2^16 = 65536
