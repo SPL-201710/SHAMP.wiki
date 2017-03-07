@@ -24,4 +24,11 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 ## Diagrama de variabilidad
 ![](https://s28.postimg.org/zf1voq071/Shamp_Variabilidad.png)
 
+#Posibles combinaciones
+2^16 = 65536
+
+#Porcentaje de variabilidad
+Todas las posibles combinaciones 2 ^ 26 + 2 ^ 16 =  67108864 + 65536 = 67174400
+Porcentaje de variabilidad = 65536 / 67174400 = 0.0009
+
 [Volver al inicio](https://github.com/SPL-201710/SHAMP/wiki/Home)
