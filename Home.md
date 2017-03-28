@@ -1,7 +1,7 @@
-##S.I.A.
+# S.I.A.
 ![](https://s11.postimg.org/4o5u7so6r/SIAlogo_Andes.jpg)
 
-##Proyecto SHAMP 
+# Proyecto SHAMP 
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
 * [¿Que es S.I.A.?](https://github.com/SPL-201710/SHAMP/wiki/SIA)
