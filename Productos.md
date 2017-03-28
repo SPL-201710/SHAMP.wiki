@@ -25,7 +25,8 @@ A continuación se presenta el cuadro comparativo de la familia de productos que
 
 Para mayor información por favor remitirse a la presentación del proyecto
 
-[Presentación Inicial](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx)
+## Presentación
+A continuación se presenta una breve descripción de lo que se desarrollará en el proyecto. [Presentación Inicial](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx)
 
 ## Calendario
 Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
