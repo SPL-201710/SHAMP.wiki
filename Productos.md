@@ -1,6 +1,9 @@
 # Nombre del proyecto: SHAMP
 ![](https://s29.postimg.org/bfcyp3lyf/Logo_SHAMP.png)
 
+### Presentación
+A continuación se presenta el contenido del Proyecto Shamp, donde se realizan algunas aclaraciones sobre la Empresa S.I.A. y así mismo el desarrollo de sus proyectos. Para descargar ingrese [aquí](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx). También puede ver más información a continuación.
+
 ## Familia de productos:
 ### SHAMP - Retail: 
 ![retail](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAmIAAAAJGNmMDU2MjVjLTdjZGYtNDNjYy04MjJhLWE1ZTkyMTc0MzkwOA.png)
@@ -24,9 +27,6 @@ A continuación se presenta el cuadro comparativo de la familia de productos que
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/Tabla%20de%20Comparacion%20de%20Productos.jpeg)
 
 Para mayor información por favor remitirse a la presentación del proyecto
-
-## Presentación
-A continuación se presenta una breve descripción de lo que se desarrollará en el proyecto. [Presentación Inicial](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx)
 
 ## Calendario
 Para más información sobre el calendario, ingrese [aquí](https://github.com/SPL-201710/SHAMP/wiki/Calendario)
