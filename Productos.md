@@ -29,17 +29,12 @@ Permitir la integración entre clientes finales y proveedores de productos o ser
 
 Administrar la agenda diaria de un artista independiente para el desarrollo de labores a domicilio.
 
-### Propuesta de valor
-Bajo este esquema el cliente puede solicitar un diseño totalmente personalizado a alguno de los proveedores que están en la plataforma. El cliente pude verificar los diseños y sus creadores para seleccionar el que el consideré más alienado a sus gustos. Posterior a ello el cliente puede generar una negociación directa con el diseñador para establecer los parámetros del diseño y los costos que este va a tener.
-
-Por lo que se agregan funcionalidades variables a la tienda:
-+ **Comunicación:** es necesario permitir la comunicación directa entre el cliente y el diseñador a través de mensajes directos, ya que no todos los aspectos se pueden trabajar por medio de comentarios en los productos. 
-+ **Producto personalizado:** el proveedor debe poder generar un producto personalizado según las necesidades del cliente, el cual solo puede ser accedido por el cliente que lo solicito.
-+ **Facturación de producto:** Como el entregable está completamente personalizado, la plataforma debe permitir la facturación del mismo teniendo en cuenta las negociaciones realizadas y el cobro de las comisiones pertinentes.
-
+## Propuesta de valor
 ### Funcionalidad propuesta por SHAMP
 **Filtros:** Sin importar si el diseño es general o personalizado, la aplicación debe permitir aplicar filtros al diseño. Estos filtros son predefinidos, por ejemplo (sepia, blur, black and White, etc) no implica que el usuario como tal puede alterar el diseño presentado. Esta opción se presenta cuando el usuario esta diseñando su camiseta, antes de agregarla al carrito de compras.
 ![](http://www.thephoblographer.com/wp-content/uploads/2013/01/93831-instagram2-presets-for-lightroom-samples-tree-original-1358439909.jpg)
+
+Para mayor información sobre nuestra propuesta de valor ingrese [aquí.](https://github.com/SPL-201710/SHAMP/wiki/Propuesta-de-valor)
 
 ## Familia de Productos
 
