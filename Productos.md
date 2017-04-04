@@ -9,7 +9,7 @@ A continuación se presenta el contenido del Proyecto Shamp, donde se realizan a
 ![](https://s7.postimg.org/hmltqsm4b/Business_Model_Canvas.png)
 
 ### Video - Demo
-Se realiza un trabajo visual para la presentación del funcionamiento de la interfaz gráfica para la aplicación. Incluyendo el uso de las funcionalidades de la [parte Web](https://youtu.be/ZxBtipoAdhA) y la móvil en iOS. También se tiene el funcionamiento en un ambiente local para los [dos ambientes.](https://youtu.be/VMquhsdfZXI).
+Se realiza un trabajo visual para la presentación del funcionamiento de la interfaz gráfica para la aplicación. Incluyendo el uso de las funcionalidades de la [parte Web](https://youtu.be/ZxBtipoAdhA) y la móvil en iOS. También se tiene el funcionamiento en un [ambiente LOCAL para los dos ambientes](https://youtu.be/VMquhsdfZXI).
 
 También puede ver más información a continuación.
 
