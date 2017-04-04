@@ -7,7 +7,7 @@
 ![](https://s18.postimg.org/66dpliy89/Diagrama_Despliegue.png)
 
 ## Diagrama de componentes
-![](https://s22.postimg.org/72fivaen5/Diagrama_de_Componentes_updated.png)
+![https://s22.postimg.org/72fivaen5/Diagrama_de_Componentes_updated.png](https://s22.postimg.org/gszcd8wht/Diagrama_de_Componentes.png)
 
 ## Diagrama de Casos de Uso
 Los diagramas de casos de uso se agruparon por actores para facilitar su lectura:
