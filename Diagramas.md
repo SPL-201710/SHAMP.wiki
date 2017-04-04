@@ -15,6 +15,8 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 ### Cliente
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_ClienteV3.png)
 
+**Nota:** Módulo de compras esta dividido en dos cajas solo para facilitar la visualización pero hacen referencia al mismo módulo
+
 ### Artista
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_ArtistaV3.png)
 
