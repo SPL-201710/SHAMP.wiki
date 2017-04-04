@@ -1,8 +1,8 @@
 # Diagramas SHAMP
 
 ## Diagrama de Clases
-![](https://s3.amazonaws.com/trueaccess/Screen+Shot+2017-02-21+at+12.09.05+AM.png)
-
+![https://s3.amazonaws.com/trueaccess/Screen+Shot+2017-02-21+at+12.09.05+AM.png
+](https://s2.postimg.org/3q29fb2nt/Diagrama_Clases_Shamp.png)
 ## Diagrama de Despliegue
 ![](https://s18.postimg.org/66dpliy89/Diagrama_Despliegue.png)
 
