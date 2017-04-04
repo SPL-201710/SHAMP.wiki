@@ -5,6 +5,9 @@
 ### Diapositivas iniciales 
 A continuación se presenta el contenido del Proyecto Shamp, donde se realizan algunas aclaraciones sobre la Empresa S.I.A. y así mismo el desarrollo de sus proyectos. Para descargar ingrese [aquí](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx). 
 
+### Propuesta de negocio
+![](https://s7.postimg.org/hmltqsm4b/Business_Model_Canvas.png)
+
 ### Video - Demo
 Se realiza un trabajo visual para la presentación del funcionamiento de la interfaz gráfica para la aplicación. Incluyendo el uso de las funcionalidades de la parte Web y la móvil en IOs, el cual se encuentra [aquí](https://youtu.be/VMquhsdfZXI).
 
