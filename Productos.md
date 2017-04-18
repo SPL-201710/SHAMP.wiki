@@ -8,9 +8,11 @@ A continuación se presenta el contenido del Proyecto Shamp, donde se realizan a
 ![](https://s15.postimg.org/bdyr93h4r/ppt1.png)
 
 ### Segunda exposición
-A continuación se presenta el trabajo realizado de las partes comunes del Proyecto Shamp, donde se realizan algunas aclaraciones sobre el despliegue, como fue el trabajo en equipo, entre otras. Para ver ingrese [aquí](https://docs.google.com/a/unal.edu.co/presentation/d/1wdX8rgwau6SIPU4vnoLn9Ujs-dhdscW8n928HpkWdfE/edit?usp=sharing). [Descargar -Próximamente-]()
+A continuación se presenta el trabajo realizado de las partes comunes del Proyecto Shamp, donde se realizan algunas aclaraciones sobre el despliegue, como fue el trabajo en equipo, entre otras. Para ver ingrese [aquí](https://docs.google.com/a/unal.edu.co/presentation/d/1wdX8rgwau6SIPU4vnoLn9Ujs-dhdscW8n928HpkWdfE/edit?usp=sharing). 
 
 ![](https://s28.postimg.org/y5twp0v9p/Ppt2.png)
+[Descargar -Próximamente-]()
+
 
 ### Propuesta de negocio
 ![](https://s7.postimg.org/hmltqsm4b/Business_Model_Canvas.png)
