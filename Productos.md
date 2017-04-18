@@ -4,10 +4,12 @@
 ## Presentación
 ### Primera exposición
 A continuación se presenta el contenido del Proyecto Shamp, donde se realizan algunas aclaraciones sobre la Empresa S.I.A. y así mismo el desarrollo de sus proyectos. Para descargar ingrese [aquí](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%201/PRESENTACION_02_07_2016.pptx). 
+
 ![](https://s15.postimg.org/bdyr93h4r/ppt1.png)
 
 ### Segunda exposición
-A continuación se presenta el trabajo realizado de las partes comunes del Proyecto Shamp, donde se realizan algunas aclaraciones sobre el despliegue, como fue el trabajo en equipo, entre otras. Para ver ingrese [aquí](https://docs.google.com/a/unal.edu.co/presentation/d/1wdX8rgwau6SIPU4vnoLn9Ujs-dhdscW8n928HpkWdfE/edit?usp=sharing). 
+A continuación se presenta el trabajo realizado de las partes comunes del Proyecto Shamp, donde se realizan algunas aclaraciones sobre el despliegue, como fue el trabajo en equipo, entre otras. Para ver ingrese [aquí](https://docs.google.com/a/unal.edu.co/presentation/d/1wdX8rgwau6SIPU4vnoLn9Ujs-dhdscW8n928HpkWdfE/edit?usp=sharing). [Descargar -Próximamente-]()
+
 ![](https://s28.postimg.org/y5twp0v9p/Ppt2.png)
 
 ### Propuesta de negocio
