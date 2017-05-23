@@ -23,7 +23,14 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 ### Administrador
 ![](https://github.com/SPL-201710/SHAMP/blob/master/Entregas/Entrega%202/CU_AdminV3.png)
 
-## Diagrama de variabilidad
+
+
+## Diagrama de variabilidad 
+
+### Final 
+![](http://moodleinstitucional.uniandes.edu.co/pluginfile.php/139166/mod_label/intro/variabilidadProyecto.png)
+
+### SHAMP
 ![https://s11.postimg.org/6pvhhzmhf/Shamp_Variabilidad2.png](https://s14.postimg.org/h9worydld/variabilidad.png)
 
 **Posibles combinaciones**
