@@ -28,7 +28,7 @@ Los diagramas de casos de uso se agruparon por actores para facilitar su lectura
 ## Diagrama de variabilidad 
 
 ### Final 
-![](http://moodleinstitucional.uniandes.edu.co/pluginfile.php/139166/mod_label/intro/variabilidadProyecto.png)
+![](https://s28.postimg.org/5bpvurn2l/variabilidad_Proyecto.png)
 
 ### SHAMP
 ![https://s11.postimg.org/6pvhhzmhf/Shamp_Variabilidad2.png](https://s14.postimg.org/h9worydld/variabilidad.png)
