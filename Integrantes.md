@@ -1,6 +1,6 @@
 # Integrantes
 ## 1 - Nicolas Ordoñez Chala
-![](https://fb-s-a-a.akamaihd.net/h-ak-xfp1/v/t1.0-9/14591775_10210234223108154_1090837251604571481_n.jpg?oh=1878229d31b44044821c37fa02780694&oe=590E6085&__gda__=1493001486_f5fbcc69a70df493c4121d9e0f103df9)
+![](https://scontent.fbog4-1.fna.fbcdn.net/v/t1.0-9/14591775_10210234223108154_1090837251604571481_n.jpg?oh=406dfe028186a96de63eb41e2533480d&oe=59AC9485)
 ### Biografía: 
 21 años. Estudiante de ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia. Desarrollador en JAVA principalmente, conocimientos en Python, Prolog, Javascript, PHP, C#, entre otros. Gusto por la ingeniería de SW y la arquitectura de SW. Trabajo actualmente en Sysware Ingenieria S.A.S..  Participación en proyectos de interoperabilidad en el pre grado, uso de metodologías ágiles como SCRUM. Gusto por los videojuegos, interés en hacer que las cosas se vean bien. 
 >Mientras los deseos existan, las personas pueden seguir hacia delante. -Haruyuki Arita 
